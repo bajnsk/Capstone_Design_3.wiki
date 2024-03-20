@@ -2,8 +2,8 @@
 
 - ### [pytesseract](https://github.com/madmaze/pytesseract)
   - Google OCR API를 가져와서 python으로 쓸수있게 지원한 라이브러리
-  - 가볍고 좋긴한데 결국 API를 가져와서 쓰는셈이라서 한소리 들을것같음;;
-  - ㅅㅂ 테스트해보는데 에러 계속뜸
+  - 가볍고 좋긴한데 결국 API를 가져와서 쓰는셈이라;;;
+  - 테스트해보는데 에러 계속뜸
   - ㅎㅎ;;; 포기포기 한시간 삽질해봤는데 이거 못쓸듯 
 - ### [EasyOCR](https://github.com/JaidedAI/EasyOCR)
   - 관리 잘되고 있는 라이브러리

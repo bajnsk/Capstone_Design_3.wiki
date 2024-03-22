@@ -1,8 +1,54 @@
-## LLM 번역 성능비교
+### polyglot-ko 1.3B 모델
+- 5GB정도
+- 인퍼런스 2초쯤 걸림
+- CPU인퍼런스 52초쯤 걸림
 
-- 성능을 비교하던 중 12.8B모델이 인퍼런스할때 10초가 넘게 걸림
-- 동시에, 서버 GPU가격이 살벌한걸 감안하면(한달에 35만원) 최대한 경량화 모델로 가야할듯
-- LLM 중에 polyglot-ko 1.3B 모델이 그나마 젤 가볍고(5GB 쯤 먹음) 출력도 2초쯤에서 함
-- 퓨샷 성능을 보니까 추가적인 학습이 필수적
+### polyglot-ko 3.8B 모델
+- 15GB
 
-<img width="1287" alt="스크린샷 2024-03-18 오후 4 26 00" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/3ad9042a-f623-452e-add9-0ded98564a7b">
+### polyglot-ko 3.8B 모델 8bit quantization
+- 4.5GB !!
+
+### polyglot-ko 3.8B 모델 4bit quantization
+- 3GB !!
+- 이건 확실히;;; 안될듯
+
+### polyglot-ko 5.8B 모델
+- 22.5GB
+- 16GB를 넘어버리면 나중에 서빙을 못함;; 이건 못씀
+
+### polyglot-ko 5.8B 모델 8bit quantization
+- 6.5GB
+- 봤는데 괜찮음
+
+### polyglot-ko 5.8B 모델 4bit quantization
+- 4.1GB
+- 아주 괜찮음! 오히려 같은 모델 8bit보다 괜찮을지도?
+
+### polyglot-ko 12.8B 모델 8bit quantization
+- 13.3GB
+- 해봣는데 개별로;;;
+
+### polyglot-ko 12.8B 모델 4bit quantization
+- 7GB
+- 별로.. 그냥 12.8B는 안가는게 나을듯
+
+### KoAlpaca-Polyglot-5.8B모델 8bit quantization
+- 6.5GB
+- ㄴㄴ 별로
+
+### KoAlpaca-Polyglot-5.8B모델 8bit quantization
+- 4.1GB
+- 역시 별로
+
+### KoAlpaca모델 8bit quantization (7B)
+- 8GB
+- 그럭저럭
+
+### KoAlpaca모델 4bit quantization (7B)
+- 3.3GB
+- 그럭저럭
+
+### llama2-ko 7B모델 8bit quantization 
+- 8GB
+- 그럭저럭

@@ -52,3 +52,39 @@
 ### llama2-ko 7B모델 8bit quantization 
 - 8GB
 - 그럭저럭
+
+## 볼만한거
+
+### Polyglot 3.8B
+
+<img width="945" alt="polyglot-ko 3 8B" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/d0dc87e5-ab29-426f-88a3-96ce2806bad4">
+
+<b>
+
+### Polyglot 5.8B 8bit quantization
+
+<img width="1006" alt="polyglot-ko 5 8B 8bit" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/8bdbff75-c5fd-4540-8a26-98eaa3acc3fa">
+
+<b>
+
+### Polyglot 5.8B 4bit quantization
+
+<img width="1024" alt="polyglot-ko 5 8B 4bit" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/b97bb673-55b7-49db-b492-9c745a442b97">
+
+<b>
+
+### KoAlpaca 7B 8bit quantization
+
+<img width="1047" alt="koalpaca 7B 8bit" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/fdfa9019-323e-43b7-9b0b-a3bd6b5d016a">
+
+<b>
+
+### llama2-ko 7B 8bit quantization
+
+<img width="1029" alt="llama2-ko 7B모델 8bit quantization " src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/1bddedb4-c5e5-4d1f-b04a-71bf50276f6c">
+
+<b>
+
+### llama2-ko 7B 4bit quantization
+
+<img width="986" alt="llama2-ko 7B모델 4bit quantization " src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/6eda159c-dcd1-46f1-b99d-e85f8d52cc65">

@@ -122,3 +122,12 @@
 - 못씀 확실한 multilingual 모델을 찾아보자
 <img width="999" alt="스크린샷 2024-04-12 오후 6 04 31" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/f831aff6-1fd7-4628-b74c-63fbe467a3a9">
 
+### NLLB 3.3B
+
+- Meta에서 발표한 모델 '소외된 언어는 없다' 라는 뜻(no language left behind)
+- 번역에 특화된 모델, 그냥 translation모델
+- 충격적일정도로 잘한다;;
+- 이제까지 뭘 했나 싶다...
+- 심지어 600M distill모델도 제공한다...
+
+<img width="946" alt="스크린샷 2024-04-12 오후 6 22 13" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/da6a4fbf-6c22-4ad0-b58a-ce2532311e52">

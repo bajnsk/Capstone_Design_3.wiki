@@ -113,3 +113,12 @@
 
 <img width="966" alt="스크린샷 2024-04-12 오후 5 48 33" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/2fd68771-1a19-4a33-aeb0-e82946062696">
 
+### Gemma 2B
+
+- 2B라서 16bit 로 사용
+- 학습데이터: primarily-English data from web documents, mathematics, and code 라고함
+- 한국어 데이터 몇몇개 안들어가 있을 것 같음
+- [프롬프트 템플릿](https://www.promptingguide.ai/models/gemma)
+- 못씀 확실한 multilingual 모델을 찾아보자
+<img width="999" alt="스크린샷 2024-04-12 오후 6 04 31" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/f831aff6-1fd7-4628-b74c-63fbe467a3a9">
+

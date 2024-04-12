@@ -92,9 +92,9 @@
 
 ***
 
-<h2> 4월 5일 추가 </h2>
+## 4월 5일 추가 
 
-<h3> Mistral 7B </h3>
+### Mistral 7B 
 
 - [데이터 공개가 안되어 있어서 멀티링궐인지 확인이 어려움](https://huggingface.co/mistralai/Mistral-7B-v0.1/discussions/8)
   - 그래도 그럭저럭 한국어를 하긴 함. 한국어 데이터가 있었던것 같음
@@ -104,4 +104,12 @@
 - 아래 인퍼런스 결과
 - 결론: 못씀
 <img width="1006" alt="스크린샷 2024-04-12 오후 5 38 12" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/c936e56c-2def-4606-97a0-1814e729a848">
+
+### Mistral 7B instruction 
+
+- 대화와 QA에 특화된 모델
+- ㅎㅎ;; 탈락
+- 그냥 학습된 한국어 데이터양이 절대적으로 적은게 아닐까 싶다.
+
+<img width="966" alt="스크린샷 2024-04-12 오후 5 48 33" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/2fd68771-1a19-4a33-aeb0-e82946062696">
 

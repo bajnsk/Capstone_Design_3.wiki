@@ -88,3 +88,20 @@
 ### llama2-ko 7B 4bit quantization
 
 <img width="986" alt="llama2-ko 7B모델 4bit quantization " src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/6eda159c-dcd1-46f1-b99d-e85f8d52cc65">
+
+
+***
+
+<h2> 4월 5일 추가 </h2>
+
+<h3> Mistral 7B </h3>
+
+- [데이터 공개가 안되어 있어서 멀티링궐인지 확인이 어려움](https://huggingface.co/mistralai/Mistral-7B-v0.1/discussions/8)
+  - 그래도 그럭저럭 한국어를 하긴 함. 한국어 데이터가 있었던것 같음
+- 7B라서 4bit quantization 이 필요하지 않을까
+- [프롬프트 템플릿](https://www.promptingguide.ai/models/mistral-7b)
+- 역시 8bit quant 는 너무 느림 20초 쯤 걸림 램도 11기가쯤 먹음
+- 아래 인퍼런스 결과
+- 결론: 못씀
+<img width="1006" alt="스크린샷 2024-04-12 오후 5 38 12" src="https://github.com/bajnsk/Capstone_Design_3/assets/52832716/c936e56c-2def-4606-97a0-1814e729a848">
+
